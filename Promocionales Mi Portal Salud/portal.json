@@ -7,8 +7,8 @@
     { "imagen": "Escribenos por Whatsapp.png", "enlace": "https://wa.me/529931038444" }
   ],
   "blog": [
-    { "titulo": "¿Tu glucosa está bien?", "imagen": "blog-1.jpg", "enlace": "https://labnapoles.mx/estudios-glucosa-diabetes-villahermosa" },
-    { "titulo": "Octubre Rosa", "imagen": "blog-2.jpg", "enlace": "https://labnapoles.mx/octubre-rosa-deteccion-oportuna-cancer-de-mama" },
-    { "titulo": "¡Dale un grito de victoria a tu salud!", "imagen": "blog-3.jpg", "enlace": "https://labnapoles.mx/promociones-de-septiembre" }
+    { "titulo": "¿Gripa, influenza o alergia?", "imagen": "blog-1.jpg", "enlace": "https://labnapoles.mx/gripa-influenza-o-alergia.html" },
+    { "titulo": "¿Tu glucosa está bien?", "imagen": "blog-2.jpg", "enlace": "https://labnapoles.mx/estudios-glucosa-diabetes-villahermosa" },
+    { "titulo": "Octubre Rosa", "imagen": "blog-3.jpg", "enlace": "https://labnapoles.mx/octubre-rosa-deteccion-oportuna-cancer-de-mama" }
   ]
 }
